@@ -1,0 +1,24 @@
+:root { --ink: #f4f1ff; --muted: #c9c3e6; --gold: #ffd34d; --card: rgba(255, 255, 255, 0.07); }
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); line-height: 1.6;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(180deg, #3d2179 0%, #262b7a 50%, #0f5272 100%) fixed;
+  min-height: 100vh;
+}
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+a { color: var(--gold); }
+h1, h2 { line-height: 1.25; }
+h1 { font-size: 2.2rem; margin: 0.2em 0; }
+h2 { font-size: 1.25rem; margin-top: 2em; }
+.muted { color: var(--muted); }
+.card { background: var(--card); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 18px; padding: 20px 22px; }
+.hero { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.hero img.icon { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+.shot { width: 240px; max-width: 100%; border-radius: 22px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); }
+.cols { display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start; }
+.cols > div { flex: 1 1 280px; }
+.badge { display: inline-block; background: var(--gold); color: #2a1c55; font-weight: 700; border-radius: 999px; padding: 6px 16px; }
+.games a { display: flex; gap: 16px; align-items: center; text-decoration: none; color: var(--ink); }
+.games img { width: 72px; height: 72px; border-radius: 16px; }
+footer { margin-top: 48px; font-size: 0.9rem; color: var(--muted); }
